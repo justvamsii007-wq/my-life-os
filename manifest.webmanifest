@@ -1,0 +1,10 @@
+{
+  "name": "MY LIFE OS - Personal Transformation Tracker",
+  "short_name": "MY LIFE OS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101511",
+  "theme_color": "#101511",
+  "description": "Fitness, skincare, sleep and screenwriting tracker",
+  "icons": []
+}
