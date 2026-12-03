@@ -128,3 +128,8 @@ render();
 if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
 </script>
 </body></html>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#111318">
+<script>
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+</script>
